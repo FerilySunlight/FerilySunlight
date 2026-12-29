@@ -1,12 +1,9 @@
 <p align="center">
-  <a href="https://ferily.moe">
-    <img src="./assets/hero.svg" alt="Ferily — Multidisciplinary Creator" width="100%" />
-  </a>
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1100&color=F58B54&center=true&vCenter=true&width=720&height=38&lines=Multidisciplinary+Creator+%E2%80%94+Code+%C2%B7+Sound+%C2%B7+3D+%C2%B7+Visuals;Building+free%2C+open-source+apps+for+macOS+%26+Windows;Electronic+Music+Producer+%C2%B7+VRChat+World+Builder+%C2%B7+UI%2FUX;Creator+of+Feriverse+%C2%B7+ferily.moe" alt="Typing introduction" />
 </p>
+
+<h1 align="center">Hi, I'm Ferily</h1>
+<h3 align="center">Multidisciplinary Creator · Code · Sound · 3D &amp; Worlds · Visuals</h3>
 
 <p align="center">
   <a href="https://ferily.moe"><img src="https://img.shields.io/badge/Website-ferily.moe-f58b54?style=for-the-badge&labelColor=161b22" alt="Website" /></a>
@@ -157,28 +154,6 @@ Hi! I'm **Ferily** (also known as **GrazySmash**) — a multidisciplinary creato
 
 ---
 
-## GitHub Stats & Activity
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FerilySunlight&theme=github_dark" alt="GitHub Profile Summary" width="96%" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=FerilySunlight&hide_border=false&background=0D1117&border=21262D&ring=F58B54&fire=F58B54&currStreakLabel=F58B54&currStreakNum=F0F6FC&sideNums=F0F6FC&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" height="175" />
-  &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FerilySunlight&theme=github_dark" alt="Top Languages by Repo" height="175" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FerilySunlight/FerilySunlight/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FerilySunlight/FerilySunlight/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/FerilySunlight/FerilySunlight/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
-</p>
-
----
-
 ## Connect
 
 <p align="center">
@@ -195,8 +170,4 @@ Hi! I'm **Ferily** (also known as **GrazySmash**) — a multidisciplinary creato
 
 <p align="center">
   <sub>Open for commissions across music, 3D, design, video, game dev, and web development.</sub>
-</p>
-
-<p align="center">
-  <img src="./assets/footer.svg" alt="Memory sealed in crystal · Sound connecting the cycles" width="100%" />
 </p>
