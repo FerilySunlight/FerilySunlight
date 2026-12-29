@@ -15,7 +15,7 @@
   <a href="https://t.me/FerilySunlight"><img src="https://img.shields.io/badge/Telegram-Chat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=161b22" alt="Telegram" /></a>
   <a href="https://www.youtube.com/@FerilyMusic"><img src="https://img.shields.io/badge/YouTube-Music-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=161b22" alt="YouTube" /></a>
   <a href="https://open.spotify.com/artist/31Kr17nWgi1xpGSJkpaDPi"><img src="https://img.shields.io/badge/Spotify-Listen-1DB954?style=for-the-badge&logo=spotify&logoColor=white&labelColor=161b22" alt="Spotify" /></a>
-  <a href="https://x.com/FerilyMusic"><img src="https://img.shields.io/badge/X-Follow-e5e7eb?style=for-the-badge&logo=x&logoColor=white&labelColor=161b22" alt="X" /></a>
+  <a href="https://x.com/FerilyMusic"><img src="https://img.shields.io/badge/X-Follow-3f3f46?style=for-the-badge&logo=x&logoColor=white&labelColor=161b22" alt="X" /></a>
 </p>
 
 ---
@@ -102,7 +102,7 @@ Hi! I'm **Ferily** (also known as **GrazySmash**) — a multidisciplinary creato
 
 <p>
   <img src="https://img.shields.io/badge/Swift-161b22?style=flat-square&logo=swift&logoColor=F05138" alt="Swift" />
-  <img src="https://img.shields.io/badge/C%23-161b22?style=flat-square&color=512BD4" alt="C#" />
+  <img src="https://img.shields.io/badge/C%23-161b22?style=flat-square" alt="C#" />
   <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/C++-161b22?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++" />
   <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
@@ -120,22 +120,22 @@ Hi! I'm **Ferily** (also known as **GrazySmash**) — a multidisciplinary creato
 <p>
   <img src="https://img.shields.io/badge/Blender-161b22?style=flat-square&logo=blender&logoColor=E87D0D" alt="Blender" />
   <img src="https://img.shields.io/badge/Figma-161b22?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma" />
-  <img src="https://img.shields.io/badge/Substance_Painter-161b22?style=flat-square&color=E87D0D" alt="Substance Painter" />
-  <img src="https://img.shields.io/badge/Photoshop-161b22?style=flat-square&color=31A8FF" alt="Photoshop" />
-  <img src="https://img.shields.io/badge/Clip_Studio_Paint-161b22?style=flat-square&color=555555" alt="Clip Studio Paint" />
+  <img src="https://img.shields.io/badge/Substance_Painter-161b22?style=flat-square" alt="Substance Painter" />
+  <img src="https://img.shields.io/badge/Photoshop-161b22?style=flat-square" alt="Photoshop" />
+  <img src="https://img.shields.io/badge/Clip_Studio_Paint-161b22?style=flat-square" alt="Clip Studio Paint" />
 </p>
 
 **Audio & Video**
 
 <p>
-  <img src="https://img.shields.io/badge/Ableton_Live-161b22?style=flat-square&color=f58b54" alt="Ableton Live" />
-  <img src="https://img.shields.io/badge/FL_Studio-161b22?style=flat-square&color=f58b54" alt="FL Studio" />
+  <img src="https://img.shields.io/badge/Ableton_Live-161b22?style=flat-square" alt="Ableton Live" />
+  <img src="https://img.shields.io/badge/FL_Studio-161b22?style=flat-square" alt="FL Studio" />
   <img src="https://img.shields.io/badge/DaVinci_Resolve-161b22?style=flat-square&logo=davinciresolve&logoColor=FF5252" alt="DaVinci Resolve" />
-  <img src="https://img.shields.io/badge/After_Effects-161b22?style=flat-square&color=9999FF" alt="After Effects" />
-  <img src="https://img.shields.io/badge/Premiere_Pro-161b22?style=flat-square&color=9999FF" alt="Premiere Pro" />
-  <img src="https://img.shields.io/badge/TouchDesigner-161b22?style=flat-square&color=333333" alt="TouchDesigner" />
+  <img src="https://img.shields.io/badge/After_Effects-161b22?style=flat-square" alt="After Effects" />
+  <img src="https://img.shields.io/badge/Premiere_Pro-161b22?style=flat-square" alt="Premiere Pro" />
+  <img src="https://img.shields.io/badge/TouchDesigner-161b22?style=flat-square" alt="TouchDesigner" />
   <img src="https://img.shields.io/badge/OBS_Studio-161b22?style=flat-square&logo=obsstudio&logoColor=white" alt="OBS Studio" />
-  <img src="https://img.shields.io/badge/Rekordbox-161b22?style=flat-square&color=00A8E8" alt="Rekordbox" />
+  <img src="https://img.shields.io/badge/Rekordbox-161b22?style=flat-square" alt="Rekordbox" />
 </p>
 
 <details>
